@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1006 1044" role="img" aria-labelledby="title desc">
+  <title id="title">Lexitheia logo</title>
+  <desc id="desc">Vector trace of the Lexitheia brand mark using navy and green brand colors.</desc>
+  <g id="navy" transform="translate(0,1044) scale(0.1,-0.1)" fill="#0D192D">
+    <path d="M1158 10433 l-1148 -3 0 -5195 0 -5195 3590 0 3590 0 0 935 0 935
+    -2435 0 -2435 0 0 4265 c0 2346 -3 4264 -7 4263 -5 -2 -524 -4 -1155 -5z"/>
+  </g>
+  <g id="green" transform="translate(0,1044) scale(0.1,-0.1)" fill="#118179">
+    <path d="M8905 2100 c-295 -26 -592 -199 -757 -443 -54 -80 -122 -225 -147
+    -317 -62 -227 -47 -466 45 -684 204 -484 723 -741 1234 -610 341 88 630 369
+    728 709 67 229 53 501 -35 707 -108 251 -284 435 -526 548 -160 75 -351 107
+    -542 90z"/>
+  </g>
+</svg>
