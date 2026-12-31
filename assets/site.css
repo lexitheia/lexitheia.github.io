@@ -224,6 +224,10 @@ section { padding: 6.5rem 0; }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2rem; }
 .foot img { height: 1.5rem; width: auto; margin-bottom: 0.9rem; }
 .foot nav { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.social { display: flex; gap: 0.9rem; margin-top: 1.1rem; }
+.social a { display: inline-flex; color: var(--muted-foreground); }
+.social a:hover { color: var(--primary); }
+.social svg { width: 1.3rem; height: 1.3rem; }
 .legal-note { margin-top: 2.2rem; padding-top: 1.6rem; border-top: 1px solid var(--border); font-size: 0.85rem; }
 .legal-note strong { color: var(--foreground); }
 
